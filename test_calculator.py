@@ -4,7 +4,7 @@ from calculator import safe_int, pick_failed, make_line
 
 
 def test_safe_int_normal():
-    assert safe_int("3") == 4
+    assert safe_int("3") == 3
     assert safe_int(7) == 7
 
 
